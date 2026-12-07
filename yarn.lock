@@ -901,27 +901,18 @@
     "@jridgewell/resolve-uri" "^3.0.3"
     "@jridgewell/sourcemap-codec" "^1.4.10"
 
-"@microsoft/api-documenter@^7.30.20":
-  version "7.30.20"
-  resolved "https://registry.yarnpkg.com/@microsoft/api-documenter/-/api-documenter-7.30.20.tgz#bd030e9451abe503f088e3fb8c10a8a4ab133313"
-  integrity sha512-aGyajeJv7uXKUKk3Ds8geXWnWI7NHBtk7jeWPYOSQlsIKP+B5Zo+4THt1V+orRdQi/GiB+P0F1F6Y6TIGuk28g==
+"@microsoft/api-documenter@^7.30.21":
+  version "7.30.21"
+  resolved "https://registry.yarnpkg.com/@microsoft/api-documenter/-/api-documenter-7.30.21.tgz#6948eb63bf569ff482aeb402910732c3583deb2f"
+  integrity sha512-8+hPEQ9rW1uAHkVMbEOhYtkE7tLAgacQb/OgJSC0Y+iNa8VHA1r97bhMlvlFRh02YfIv3vE/b4nLi/VBRWbUdQ==
   dependencies:
-    "@microsoft/api-extractor-model" "7.33.16"
+    "@microsoft/api-extractor-model" "7.33.17"
     "@microsoft/tsdoc" "~0.17.0"
-    "@rushstack/node-core-library" "5.25.2"
-    "@rushstack/terminal" "0.24.8"
-    "@rushstack/ts-command-line" "5.3.18"
+    "@rushstack/node-core-library" "5.25.3"
+    "@rushstack/terminal" "0.24.9"
+    "@rushstack/ts-command-line" "5.3.19"
     js-yaml "~4.3.2"
     resolve "~1.22.1"
-
-"@microsoft/api-extractor-model@7.33.16":
-  version "7.33.16"
-  resolved "https://registry.yarnpkg.com/@microsoft/api-extractor-model/-/api-extractor-model-7.33.16.tgz#b411cb10fe17b78dbfae076c46ddbc7cadda1fa5"
-  integrity sha512-MO61eHRI3DDieE9pxNo5xc096NGUQAIKzEPW6IhNNGU9K4EIhRSYiXfroDZX4joNkrWBMzAMp3WhbPGbHG5zHQ==
-  dependencies:
-    "@microsoft/tsdoc" "~0.17.0"
-    "@microsoft/tsdoc-config" "~0.18.2"
-    "@rushstack/node-core-library" "5.25.2"
 
 "@microsoft/api-extractor-model@7.33.17":
   version "7.33.17"
@@ -1513,20 +1504,6 @@
     estree-walker "^2.0.2"
     picomatch "^2.3.1"
 
-"@rushstack/node-core-library@5.25.2":
-  version "5.25.2"
-  resolved "https://registry.yarnpkg.com/@rushstack/node-core-library/-/node-core-library-5.25.2.tgz#db3ff15619821f91834b0f0fa8ec51e3ab7fb5e0"
-  integrity sha512-76QGqWRVMtd/KZqhfSOMBgDvxIUsYPhUBhLSorGdn/wwkuESoJ2/cUI3KmfMKrZrE72o8Lau4P8kCBH/omI17Q==
-  dependencies:
-    ajv "~8.20.0"
-    ajv-draft-04 "~1.0.0"
-    ajv-formats "~3.0.1"
-    fs-extra "~11.3.0"
-    import-lazy "~4.0.0"
-    jju "~1.4.0"
-    resolve "~1.22.1"
-    semver "~7.7.4"
-
 "@rushstack/node-core-library@5.25.3":
   version "5.25.3"
   resolved "https://registry.yarnpkg.com/@rushstack/node-core-library/-/node-core-library-5.25.3.tgz#2f58eabb71ab4b15e966b219718e4edbd41cb94a"
@@ -1554,15 +1531,6 @@
     jju "~1.4.0"
     resolve "~1.22.1"
 
-"@rushstack/terminal@0.24.8":
-  version "0.24.8"
-  resolved "https://registry.yarnpkg.com/@rushstack/terminal/-/terminal-0.24.8.tgz#1553c55aadda2e0a4e83dcb1a5d9db26078e9e06"
-  integrity sha512-VJAq8ZVgnEtXOC+FnBL3YdP5YNBibT9JvRvEuXsqi0ENZ+Ha0uR9CaK2c+4y8hdk/n6Y2SJ6+AZYDfSQmqupWg==
-  dependencies:
-    "@rushstack/node-core-library" "5.25.2"
-    "@rushstack/problem-matcher" "0.2.1"
-    supports-color "~8.1.1"
-
 "@rushstack/terminal@0.24.9":
   version "0.24.9"
   resolved "https://registry.yarnpkg.com/@rushstack/terminal/-/terminal-0.24.9.tgz#332fc3ef9b676fe5ee35a621fceb4de8fd937692"
@@ -1571,16 +1539,6 @@
     "@rushstack/node-core-library" "5.25.3"
     "@rushstack/problem-matcher" "0.2.1"
     supports-color "~8.1.1"
-
-"@rushstack/ts-command-line@5.3.18":
-  version "5.3.18"
-  resolved "https://registry.yarnpkg.com/@rushstack/ts-command-line/-/ts-command-line-5.3.18.tgz#561c3bd0bd00ee00ea3e7d94890034039ea3a98e"
-  integrity sha512-acP68tGx/DJEIQgTqj/xStBRaghN7axV+uAjNasDjVXgHgHaLQ1f16/bbXtw6mNLjURhTORD4fdfbOZM7kyWcw==
-  dependencies:
-    "@rushstack/terminal" "0.24.8"
-    "@types/argparse" "1.0.38"
-    argparse "~1.0.9"
-    string-argv "~0.3.1"
 
 "@rushstack/ts-command-line@5.3.19":
   version "5.3.19"
