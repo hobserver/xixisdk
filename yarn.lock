@@ -595,11 +595,6 @@
   dependencies:
     minipass "^7.0.4"
 
-"@isaacs/nonrecursive-glob-match@^1.1.0":
-  version "1.1.0"
-  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz#b1d69b8938aab4c292f7fde628c47dc1dbd737ef"
-  integrity sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==
-
 "@isaacs/nonrecursive-glob-match@^1.1.13":
   version "1.1.13"
   resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.13.tgz#ad11b1bca9c5c8b7d7e452258bf4be15a8f50f43"
@@ -897,15 +892,6 @@
     js-yaml "~4.3.2"
     resolve "~1.22.1"
 
-"@microsoft/api-extractor-model@7.33.18":
-  version "7.33.18"
-  resolved "https://registry.yarnpkg.com/@microsoft/api-extractor-model/-/api-extractor-model-7.33.18.tgz#4e76b7ce8c337e78613ebddb71d6ce765463ad63"
-  integrity sha512-RknFY/CDTV3/bLZCPmX91f/iK4BuB3rZICDxQG6gUM9e6d0Cf8/JQ9GAstiI+y3qhZnugEdXmsJNrZB76HPOcQ==
-  dependencies:
-    "@microsoft/tsdoc" "~0.17.0"
-    "@microsoft/tsdoc-config" "~0.18.2"
-    "@rushstack/node-core-library" "5.25.4"
-
 "@microsoft/api-extractor-model@7.33.20":
   version "7.33.20"
   resolved "https://registry.yarnpkg.com/@microsoft/api-extractor-model/-/api-extractor-model-7.33.20.tgz#02d770e5e6b4db9bd48dbd5c45009b93818c914c"
@@ -915,18 +901,18 @@
     "@microsoft/tsdoc-config" "~0.18.2"
     "@rushstack/node-core-library" "5.26.0"
 
-"@microsoft/api-extractor@^7.61.0":
-  version "7.61.0"
-  resolved "https://registry.yarnpkg.com/@microsoft/api-extractor/-/api-extractor-7.61.0.tgz#2f71ee43d3c37ceeb01c56fe67b2ba86e6b6a36f"
-  integrity sha512-WkVdDjKc1jkTBfky89qs5aLQRSbb7qfODNY90p2ltxBGPwLLkpvhc0gAaPd4ACI+Al99DUL9rNDUIVIckkS78w==
+"@microsoft/api-extractor@^7.61.2":
+  version "7.61.2"
+  resolved "https://registry.yarnpkg.com/@microsoft/api-extractor/-/api-extractor-7.61.2.tgz#c5dc501270dda23af575527ac6b27f37b884c773"
+  integrity sha512-NCztsAge0ozhaXso3IdO4pl7Upqq7oLpXHOzzGzg9khpPR8gImd3LkL3uYFX2gr9csWy6bHKx9GQuBRHBFxwEA==
   dependencies:
-    "@microsoft/api-extractor-model" "7.33.18"
+    "@microsoft/api-extractor-model" "7.33.20"
     "@microsoft/tsdoc" "~0.17.0"
     "@microsoft/tsdoc-config" "~0.18.2"
-    "@rushstack/node-core-library" "5.25.4"
+    "@rushstack/node-core-library" "5.26.0"
     "@rushstack/rig-package" "0.7.4"
-    "@rushstack/terminal" "0.24.10"
-    "@rushstack/ts-command-line" "5.3.20"
+    "@rushstack/terminal" "0.24.12"
+    "@rushstack/ts-command-line" "5.3.22"
     diff "~8.0.2"
     minimatch "~11.0.9"
     resolve "~1.22.1"
@@ -1515,20 +1501,6 @@
     estree-walker "^2.0.2"
     picomatch "^4.0.4"
 
-"@rushstack/node-core-library@5.25.4":
-  version "5.25.4"
-  resolved "https://registry.yarnpkg.com/@rushstack/node-core-library/-/node-core-library-5.25.4.tgz#e6e81f11ddabfd6074a51d7ff7c01dda597390e8"
-  integrity sha512-j0jLPqWoxowzTmtRZZ5oCaAnVALe48UmV2HsEvTdiEews4Ilh5FcM6QId1X3HRMzlZslaNMTy1PCLf2HHBSk9w==
-  dependencies:
-    ajv "~8.20.0"
-    ajv-draft-04 "~1.0.0"
-    ajv-formats "~3.0.1"
-    fs-extra "~11.3.0"
-    import-lazy "~4.0.0"
-    jju "~1.4.0"
-    resolve "~1.22.1"
-    semver "~7.7.4"
-
 "@rushstack/node-core-library@5.26.0":
   version "5.26.0"
   resolved "https://registry.yarnpkg.com/@rushstack/node-core-library/-/node-core-library-5.26.0.tgz#585db73c1f192c1c1038dfad955252a7513a8fc8"
@@ -1555,15 +1527,6 @@
     jju "~1.4.0"
     resolve "~1.22.1"
 
-"@rushstack/terminal@0.24.10":
-  version "0.24.10"
-  resolved "https://registry.yarnpkg.com/@rushstack/terminal/-/terminal-0.24.10.tgz#07b2fa3475e16875ae0be711243b2d759549679f"
-  integrity sha512-OXHYAgEK8FM3UTR2bwLlE+0Ki/JRXfblMrMwHxfTDQXsXhaVaebQO94EQZtfgqpIcT4nLfL7IW/YwGfMVVM4KQ==
-  dependencies:
-    "@rushstack/node-core-library" "5.25.4"
-    "@rushstack/problem-matcher" "0.2.1"
-    supports-color "~8.1.1"
-
 "@rushstack/terminal@0.24.12":
   version "0.24.12"
   resolved "https://registry.yarnpkg.com/@rushstack/terminal/-/terminal-0.24.12.tgz#257bc4fbfbf5c7aa99256d6d1a549754ea620c97"
@@ -1572,16 +1535,6 @@
     "@rushstack/node-core-library" "5.26.0"
     "@rushstack/problem-matcher" "0.2.1"
     supports-color "~8.1.1"
-
-"@rushstack/ts-command-line@5.3.20":
-  version "5.3.20"
-  resolved "https://registry.yarnpkg.com/@rushstack/ts-command-line/-/ts-command-line-5.3.20.tgz#817d0057da8afbc192009aa25b9b5278c60321ae"
-  integrity sha512-hUnKANoseowG3nbyzi8nZx7L46T8bMZj0BLbbzEHUDwDrIsUHDXN2r7SwMODvh/52oHE0R0zr49MGfmpyxdgSg==
-  dependencies:
-    "@rushstack/terminal" "0.24.10"
-    "@types/argparse" "1.0.38"
-    argparse "~1.0.9"
-    string-argv "~0.3.1"
 
 "@rushstack/ts-command-line@5.3.22":
   version "5.3.22"
@@ -2580,13 +2533,6 @@ brace-expansion@^2.0.1:
   integrity sha512-XnAIvQ8eM+kC6aULx6wuQiwVsnzsi9d3WxzV3FpWTGA19F621kwdbsAcFKXgKUHZWsy+mY6iL1sHTxWEFCytDA==
   dependencies:
     balanced-match "^1.0.0"
-
-brace-expansion@^5.0.12:
-  version "5.0.12"
-  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.0.12.tgz#995fbb4750a77c4d16a7dc942ff2ca6ef8e675ec"
-  integrity sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==
-  dependencies:
-    balanced-match "^4.0.2"
 
 brace-expansion@^5.0.8:
   version "5.0.13"
@@ -3944,7 +3890,7 @@ fragment-cache@^0.2.1:
   dependencies:
     map-cache "^0.2.2"
 
-fs-extra@^11.0.0, fs-extra@~11.3.0:
+fs-extra@^11.0.0:
   version "11.3.0"
   resolved "https://registry.yarnpkg.com/fs-extra/-/fs-extra-11.3.0.tgz#0daced136bbaf65a555a326719af931adc7a314d"
   integrity sha512-Z4XaCL6dUDHfP/jT25jJKMmtxvuwbkrD1vNSMFlo9lNLY2c5FHYSQgHPRZUjAB26TpDEoW9HCOgplrdbaPV/ew==
@@ -5991,15 +5937,7 @@ minimatch@^10.0.3, minimatch@^10.2.2, minimatch@^10.2.5:
   dependencies:
     brace-expansion "^5.0.8"
 
-minimatch@^11.0.2, minimatch@^11.0.5, minimatch@^11.0.8, minimatch@^11.0.9, minimatch@~11.0.9:
-  version "11.0.13"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.13.tgz#71d15b63ab3c587fff66f3bbdd4cd23a7b80479d"
-  integrity sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==
-  dependencies:
-    "@isaacs/nonrecursive-glob-match" "^1.1.0"
-    brace-expansion "^5.0.12"
-
-minimatch@^11.0.28:
+minimatch@^11.0.2, minimatch@^11.0.28, minimatch@^11.0.5, minimatch@^11.0.8, minimatch@^11.0.9, minimatch@~11.0.9:
   version "11.0.28"
   resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.28.tgz#397c2aa5f717d6be0d8b19a5e2b774178ee67845"
   integrity sha512-jtXG/cRrI1RoEbBqbbMYLA/+rXk52vFbsbo5wW4+YnBnUwhQHbVT0/mPgdfwTlKq2m2MGRrWKELY/UomAaL0VQ==
